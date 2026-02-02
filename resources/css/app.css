@@ -1,0 +1,43 @@
+/* Body background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5; /* light gray background */
+    min-height: 100vh;
+}
+
+/* Container card */
+.card {
+    background-color: #ffffff; /* white card */
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Flash messages */
+.message {
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 4px;
+}
+
+.message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Table spacing */
+.table {
+    margin-top: 20px;
+}
+
+/* Form spacing */
+.form-control,
+.btn {
+    margin-bottom: 10px;
+}
