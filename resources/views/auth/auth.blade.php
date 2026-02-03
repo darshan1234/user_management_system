@@ -9,9 +9,17 @@
 
         <p class="text-center">Scan this QR code with your Google Authenticator app:</p>
 
-        <div class="text-center mb-3">
+        <!-- <div class="text-center mb-3">
             <img src="{{ $QR_Image }}" alt="2FA QR Code">
-        </div>
+        </div> -->
+        <!-- <div class="text-center mb-3">
+    <img src="data:image/svg+xml;utf8,{{ urlencode($QR_Image) }}" alt="2FA QR Code">
+</div> -->
+<div class="text-center mb-3">
+    {!! $QR_Image !!}
+</div>
+
+
 
         <form method="POST" action="{{ route('2fa.verify') }}">
             @csrf
