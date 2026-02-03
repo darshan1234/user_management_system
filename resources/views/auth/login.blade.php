@@ -4,13 +4,13 @@
 
 @section('content')
 <style>
-    body {
+    /* body {
         background: linear-gradient(135deg, #6B73FF 0%, #000DFF 100%);
         height: 100vh;
         display: flex;
         align-items: center;
         justify-content: center;
-    }
+    } */
 
     .login-card {
         background-color: #fff;
@@ -21,6 +21,7 @@
         max-width: 420px;
         text-align: center;
         animation: fadeIn 1s ease-in-out;
+        margin: 0px auto;
     }
 
     @keyframes fadeIn {

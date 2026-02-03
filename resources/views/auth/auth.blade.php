@@ -25,7 +25,7 @@
             @csrf
             <div class="mb-3">
                 <label>One-Time Password</label>
-                <input type="text" name="one_time_password" class="form-control" placeholder="Enter OTP">
+                <input type="text" maxlength="6" name="one_time_password" class="form-control" placeholder="Enter OTP">
                 @error('one_time_password') <span class="text-danger">{{ $message }}</span> @enderror
             </div>
 

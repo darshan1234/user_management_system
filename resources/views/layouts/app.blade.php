@@ -110,7 +110,9 @@
 
 <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
     <div class="container">
-        <a class="navbar-brand" href="{{ route('users.view.index') }}">User Management</a>
+       <div>
+         <a class="navbar-brand" href="{{ route('users.view.index') }}">User Management</a>
+       </div>
 
         <div class="d-flex ms-auto">
             @auth
